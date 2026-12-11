@@ -1,5 +1,5 @@
 <h1>Roman Pavlov</h1>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=12A4D9&random=false&width=435&lines=Product+Management+and+Web+Development." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=12A4D9&random=false&width=435&lines=Product+Management" alt="Typing SVG" /></a>
 
  <h2>About me</h2>
 <li>Product manager with 5+ years of working experience.</li>

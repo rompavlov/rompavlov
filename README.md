@@ -2,8 +2,8 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=12A4D9&random=false&width=435&lines=Full-Stack+Developer+Student" alt="Typing SVG" /></a>
 
  <h2>About me</h2>
-<li>Project manager with 5+ years of working experience.</li>
-<li>Full-Stack Developer at Yandex Practicum (web-development course).</li>
+<li>Product manager with 5+ years of working experience.</li>
+<li>Product Management & Delivery.</li>
 
 <h4>🦸 Web-products launched, as a product manager:</h4>
 <li><a target="_blank" href="https://portalaura.com">Online Portal for Tenants (web)</a>;</li>
